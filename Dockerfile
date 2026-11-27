@@ -1,4 +1,4 @@
-FROM python:3.14
+FROM python:3.15
 
 # Install python stuff
 RUN mkdir -p /opt/devops-docs
