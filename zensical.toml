@@ -83,7 +83,7 @@ enabled_if_env = "ENABLE_PDF_EXPORT"
 
 [project.plugins.redirects]
 redirect_maps = {
-  "app/ansible.md" = "infra/ansible/overview.md"
+  "app/ansible.md" = "app/ansible/overview.md"
 }
 
 [project.markdown_extensions.extra]
