@@ -1,4 +1,4 @@
-zensical==0.1.4
+zensical==0.1.5
 markdown==3.11.4
 pymdown-extensions==13.1.2
 markdown-blockdiag==0.8.0
