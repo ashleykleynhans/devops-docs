@@ -1,0 +1,51 @@
+<svg width="232" height="56" viewBox="0 0 232 56" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DevOps Docs">
+  <defs>
+    <linearGradient id="plate" x1="1" y1="1" x2="231" y2="55" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="plateBorder" x1="1" y1="1" x2="231" y2="55" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="8" y1="8" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="badgeShine" x1="8" y1="8" x2="48" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wordmark" x1="130" y1="14" x2="190" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Dark plate for consistent contrast on light and dark themes -->
+  <rect x="1" y="1" width="230" height="54" rx="14" fill="url(#plate)"/>
+  <rect x="1.75" y="1.75" width="228.5" height="52.5" rx="13.25" stroke="url(#plateBorder)" stroke-width="1.5"/>
+
+  <!-- Icon badge -->
+  <rect x="8" y="8" width="40" height="40" rx="11" fill="url(#badge)"/>
+  <rect x="8" y="8" width="40" height="40" rx="11" fill="url(#badgeShine)"/>
+  <rect x="9" y="9" width="38" height="38" rx="10" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+
+  <!-- Document -->
+  <path d="M21 14.5h9.5l6 6v18.5a2 2 0 0 1-2 2H21a2 2 0 0 1-2-2V16.5a2 2 0 0 1 2-2z" fill="#FFFFFF"/>
+  <path d="M30.5 14.5v6h6" fill="#CFE0FF"/>
+  <path d="M23 25.5h9.5M23 30h9.5M23 34.5h5.5" stroke="#3B82F6" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Operational status badge -->
+  <circle cx="41" cy="41" r="5.5" fill="#22C55E" stroke="#0B1220" stroke-width="1.8"/>
+  <path d="M38.7 41.1l1.6 1.6 3-3.4" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Wordmark -->
+  <text x="58" y="33" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.5">
+    <tspan fill="#FFFFFF">DevOps</tspan>
+    <tspan dx="4" fill="url(#wordmark)">Docs</tspan>
+  </text>
+  <text x="59" y="46" font-family="Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="7.5" font-weight="700" letter-spacing="2.1" fill="#A5B4FC">DOCS AS CODE</text>
+</svg>

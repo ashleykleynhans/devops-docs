@@ -64,9 +64,9 @@ Use some inline text formatting:
 | Code + Highlighting          | \`:::bash echo "Hello"\`                                  | `:::bash echo "Hello"`                                  |
 | Keys                         | `++ctrl+alt+h++`                                          | ++ctrl+alt+h++                                          |
 | Link                         | `[Text](http://my-site.com)`                              | [Text](http://my-site.com)                              |
-| Image                        | `![Logo](../img/example-logo.svg)`                        | ![Logo](../img/example-logo.svg)                        |
-| Image (Smaller)              | `![Logo](../img/example-logo.svg){: style="width:150px"}` | ![Logo](../img/example-logo.svg){: style="width:150px"} |
-| Image (which is also a link) | `[![Logo](../img/example-logo.svg)](https://example.com)` | [![Logo](../img/example-logo.svg)](https://example.com) |
+| Image                        | `![Logo](../img/devops-docs-logo.svg)`                        | ![Logo](../img/devops-docs-logo.svg)                        |
+| Image (Smaller)              | `![Logo](../img/devops-docs-logo.svg){: style="width:150px"}` | ![Logo](../img/devops-docs-logo.svg){: style="width:150px"} |
+| Image (which is also a link) | `[![Logo](../img/devops-docs-logo.svg)](https://example.com)` | [![Logo](../img/devops-docs-logo.svg)](https://example.com) |
 
 ### Lists
 

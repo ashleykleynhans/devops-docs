@@ -48,12 +48,12 @@ nav = [
 [project.theme]
 name = "material"
 custom_dir = "overrides"
+logo = "docs/img/devops-docs-logo.svg"
 font.text = "Roboto"
 font.code = "Roboto Mono"
 static_templates = ["404.html"]
 
 [project.theme.icon]
-logo = "fontawesome/solid/book-open-reader"
 repo = "fontawesome/brands/git-alt"
 
 [[project.theme.palette]]
